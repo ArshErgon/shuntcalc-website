@@ -14,15 +14,15 @@
 		<div class="terminal mx-auto max-w-3xl overflow-hidden">
 			<pre class="text-green-400 text-sm md:text-base leading-relaxed text-left">
             <span class="mt-3"></span>
-<span class="text-cyan-400">&gt;&gt;&gt;</span> x = 5
-5
-<span class="text-cyan-400">&gt;&gt;&gt;</span> (x + 2) * 3
-<span class="text-green-300">Step 1: Push 5 → Stack: [5]</span>
-<span class="text-green-300">Step 2: Push 2 → Stack: [5, 2]</span>
-<span class="text-green-300">Step 3: Apply '+' → Result: 7 → Stack: [7]</span>
-<span class="text-green-300">Step 4: Push 3 → Stack: [7, 3]</span>
-<span class="text-green-300">Step 5: Apply '*' → Result: 21 → Stack: [21]</span>
-<span class="text-blue-400">21</span>
+            <span class="text-cyan-400">&gt;&gt;&gt;</span> x = 5
+            5
+            <span class="text-cyan-400">&gt;&gt;&gt;</span> (x + 2) * 3
+            <span class="text-green-300">Step 1: Push 5 → Stack: [5]</span>
+            <span class="text-green-300">Step 2: Push 2 → Stack: [5, 2]</span>
+            <span class="text-green-300">Step 3: Apply '+' → Result: 7 → Stack: [7]</span>
+            <span class="text-green-300">Step 4: Push 3 → Stack: [7, 3]</span>
+            <span class="text-green-300">Step 5: Apply '*' → Result: 21 → Stack: [21]</span>
+            <span class="text-blue-400">21</span>
         </pre>
 		</div>
 
@@ -54,6 +54,23 @@
 				<i class="fas fa-book mr-1"></i> MIT License
 			</span>
 		</div>
+
+        <div class="flex flex-row space-x-4 mx-auto items-center justify-center mt-8">
+  <a 
+    href="#install" 
+    class="px-6 py-2.5 bg-white border border-gray-300 text-gray-800 font-medium text-sm rounded-lg hover:bg-gray-50 hover:border-gray-400 transition-all duration-200 shadow-sm"
+  >
+    Get Started
+  </a>
+  <a 
+    href="https://github.com/ArshErgon/shuntcalc" 
+    target="_blank"
+    rel="noopener"
+    class="px-6 py-2.5 bg-gray-800 text-white font-medium text-sm rounded-lg hover:bg-gray-700 transition-colors duration-200 shadow-sm"
+  >
+    View GitHub
+  </a>
+</div>
 	</div>
 </div>
 

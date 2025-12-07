@@ -5,9 +5,9 @@
 <nav class="border-b border-gray-800 bg-gray-900 text-gray-200 py-3 px-6">
 	<div class="container mx-auto flex justify-between items-center">
 		<!-- Logo / App Name -->
-		<div class="flex items-center space-x-2">
+		<a href="/"><div class="flex items-center space-x-2">
 			<span class="font-mono font-bold text-green-400">$ shuntcalc</span>
-		</div>
+		</div></a>
 
 		<!-- Desktop Nav -->
 		<div class="hidden md:flex items-center space-x-6">
